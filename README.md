@@ -20,27 +20,12 @@ const andrea = {
 
 <p align="center" ><img src="https://raw.githubusercontent.com/awlobo/awlobo/master/github-contribution-grid-snake.svg" alt="awlobo" /></p>
 <p align="center"><img src="https://lastfm-recently-played.vercel.app/api?user=pand0ra93&count=1"></p>
-<p align="center"><img src="https://profile-counter.glitch.me/awlobo/count.svg"></p>
 
 <div align="center">
 <p>Have a good day!</p>
 <div>
-<img src="https://github.com/fnky/fnky/raw/fnky/img/smile.gif" alt="Smiley" align="center">
+<img src="https://raw.githubusercontent.com/fnky/fnky/fnky/img/smile.gif" alt="Smiley" align="center">
 </div>
 </div>
 
 
-<!--
-**awlobo/awlobo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
